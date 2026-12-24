@@ -1,4 +1,3 @@
-
 # DESIGN AND SIMULATION OF ASTABLE MULTIVIBRATOR USING NE555 TIMER
 
 ## AIM:
@@ -75,6 +74,7 @@ $$D_L = \frac{R_B}{R_A+2R_B}\times100$$
 
 <img width="855" height="972" alt="image" src="https://github.com/user-attachments/assets/a32181b5-79c5-49ff-87df-c6319ad22192" />
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/03eadc6e-e0a7-49fd-978d-a0f782b82c15" />
 
 
 
@@ -165,14 +165,17 @@ $$R_A=7.2k\Omega$$
 
 | Waveform | Amplitude (V) | TH (ms) | TL (ms) | Time Period (ms) | Frequency (Hz) |
 |---|---|---|---|---|---|
-| Output Waveform | | | | | |
-| Capacitor Waveform | | | | | |
+| Output Waveform | 4.48V|460ms | 140ms| 600ms| 1.68kHz|
+| Capacitor Waveform | 1.12V| 460ms| 1400ms|600ms | 1.68kHz|
 
 ---
 ## PRACTICAL GRAPH :
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5f513e2a-d9f0-4abc-a9cc-a2690ea72640" />
 
----
 ### SIMULATION OUTPUT AND GRAPH USING LT SPICE
+<img width="1600" height="845" alt="image" src="https://github.com/user-attachments/assets/a40c079c-5ad7-4f34-b5f9-a2f20f62f889" />
+
+
 ## RESULT:
 Thus the Astable  multivibrator is designed using 555 Timer.
 
